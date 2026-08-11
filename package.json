@@ -12,7 +12,7 @@
     "format": "prettier --write \"**/*.{js,jsx,json,md}\""
   },
   "dependencies": {
-    "@babel/core": "7.9.0",
+    "@babel/core": "7.29.6",
     "@babel/plugin-transform-react-jsx": "^7.9.1",
     "@emotion/babel-plugin-jsx-pragmatic": "0.1.5",
     "@emotion/core": "10.0.28",
